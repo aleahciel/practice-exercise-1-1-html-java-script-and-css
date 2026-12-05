@@ -1,0 +1,2 @@
+# Practice Exercise 1.1: HTML, Java script, and CSS
+A [project](https://livecodes.io/?x=https://github.com/aleahciel/practice-exercise-1-1-html-java-script-and-css/tree/gh-pages/src) created by [aleahciel](https://github.com/aleahciel) on [LiveCodes](https://livecodes.io).
